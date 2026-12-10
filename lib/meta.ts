@@ -5,6 +5,6 @@ export function pageMeta(title: string, description: string): Metadata {
   return {
     title,
     description,
-    openGraph: { title, description, images: ['/assets/img/living_marble.webp'] },
+    openGraph: { title, description, images: ['/assets/img/logo-ukal.png'] },
   };
 }

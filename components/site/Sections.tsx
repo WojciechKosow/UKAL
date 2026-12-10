@@ -92,8 +92,8 @@ export function PortalSection() {
                   />
                   <defs>
                     <linearGradient id="rg">
-                      <stop stopColor="#a9bcff" />
-                      <stop offset="1" stopColor="#ffe2bd" />
+                      <stop stopColor="#8db8ff" />
+                      <stop offset="1" stopColor="#cfe0ff" />
                     </linearGradient>
                   </defs>
                   <text x="32" y="37" textAnchor="middle" fill="#fff" fontSize="14" fontWeight="600" fontFamily="Inter,sans-serif">

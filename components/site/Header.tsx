@@ -34,18 +34,9 @@ export default function Header() {
       <header className={'nav' + (scrolled ? ' scrolled' : '')} id="nav">
         <div className="container">
           <Link href="/" className="brand" aria-label="UKAL Remonty — strona główna">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M3 11.2 12 4l9 7.2" stroke="url(#lg)" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
-              <path d="M6.5 10.5V19h11v-8.5" stroke="#f5f5f7" strokeOpacity=".9" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-              <defs>
-                <linearGradient id="lg" x1="3" y1="4" x2="21" y2="11">
-                  <stop stopColor="#ffd7a3" />
-                  <stop offset="1" stopColor="#8fa8ff" />
-                </linearGradient>
-              </defs>
-            </svg>
+            <img className="mark" src="/assets/img/mark.png" alt="" width={34} height={24} />
             <b>UKAL</b>
-            <span>Remonty</span>
+            <span className="rem">Remonty</span>
           </Link>
           <nav className="nav-links" aria-label="Główna nawigacja">
             {NAV.map((n) => (

@@ -165,18 +165,9 @@ function Portal({ p, first, save, reload }: { p: Project; first: number; save: (
         <div className="wrap">
           <header>
             <a className="brand" href="/">
-              <svg viewBox="0 0 24 24" fill="none">
-                <path d="M3 11.2 12 4l9 7.2" stroke="url(#g2)" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M6.5 10.5V19h11v-8.5" stroke="#f5f5f7" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                <defs>
-                  <linearGradient id="g2" x1="3" y1="4" x2="21" y2="11">
-                    <stop stopColor="#ffd7a3" />
-                    <stop offset="1" stopColor="#8fa8ff" />
-                  </linearGradient>
-                </defs>
-              </svg>
-              <b>UKAL</b>
-              <span>Remonty</span>
+              <img src="/assets/img/mark.png" alt="" style={{ width: '30px', height: 'auto', filter: 'drop-shadow(0 2px 8px rgba(26,108,240,.45))' }} />
+              <b style={{ fontWeight: 800, letterSpacing: '.04em' }}>UKAL</b>
+              <span style={{ fontSize: '10.5px', fontWeight: 700, letterSpacing: '.2em', color: '#4d8fff', textTransform: 'uppercase' }}>Remonty</span>
             </a>
             <span style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
               <span className="code" id="pcode">
@@ -216,8 +207,8 @@ function Portal({ p, first, save, reload }: { p: Project; first: number; save: (
                 />
                 <defs>
                   <linearGradient id="rg">
-                    <stop stopColor="#a9bcff" />
-                    <stop offset="1" stopColor="#ffe2bd" />
+                    <stop stopColor="#8db8ff" />
+                    <stop offset="1" stopColor="#cfe0ff" />
                   </linearGradient>
                 </defs>
                 <text id="ringT" x="52" y="59" textAnchor="middle" fill="#fff" fontSize="22" fontWeight="600" fontFamily="Inter,sans-serif">

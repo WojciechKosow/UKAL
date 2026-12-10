@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import './panel.css';
 
 export const metadata: Metadata = {
+  icons: { icon: '/assets/img/favicon.png' },
   title: 'UKAL · Twój remont',
   robots: { index: false, follow: false },
 };

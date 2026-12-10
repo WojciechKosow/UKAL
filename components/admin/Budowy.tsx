@@ -148,8 +148,8 @@ function Detail({ p }: { p: Project }) {
                   />
                   <defs>
                     <linearGradient id="rg2">
-                      <stop stopColor="#a9bcff" />
-                      <stop offset="1" stopColor="#ffe2bd" />
+                      <stop stopColor="#8db8ff" />
+                      <stop offset="1" stopColor="#cfe0ff" />
                     </linearGradient>
                   </defs>
                   <text x="48" y="54" textAnchor="middle" fill="#fff" fontSize="20" fontWeight="600" fontFamily="Inter,sans-serif">

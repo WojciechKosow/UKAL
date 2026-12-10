@@ -7,6 +7,14 @@ export default function Footer() {
       <div className="container">
         <div className="foot-top">
           <div>
+            <img
+              className="flogo"
+              src="/assets/img/logo-ukal.webp"
+              alt="UKAL Remonty — kompleksowe wykończenia wnętrz, Łódź i okolice"
+              width={88}
+              height={88}
+              decoding="async"
+            />
             <h4>Zadzwoń — zrobimy to dobrze.</h4>
             <a className="big-tel" href={PHONE_HREF}>
               {PHONE}

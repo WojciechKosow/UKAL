@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import './admin.css';
 
 export const metadata: Metadata = {
+  icons: { icon: '/assets/img/favicon.png' },
   title: 'UKAL · Panel firmy',
   robots: { index: false, follow: false },
 };

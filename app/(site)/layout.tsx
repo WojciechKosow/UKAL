@@ -5,17 +5,16 @@ import Header from '@/components/site/Header';
 import Footer from '@/components/site/Footer';
 import Fcta from '@/components/site/Fcta';
 import Toast from '@/components/Toast';
+import ThemeSwitch from '@/components/site/ThemeSwitch';
+import { THEME_INIT } from '@/lib/theme';
 import './site.css';
-
-const ICON =
-  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2305080f'/%3E%3Cpath d='M4 11.5 12 5l8 6.5' stroke='%23ffd7a3' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M7 11v8h10v-8' stroke='%23fff' stroke-width='1.8' fill='none'/%3E%3C/svg%3E";
 
 export const metadata: Metadata = {
   title: 'UKAL Remonty — Kompleksowe wykończenia wnętrz · Łódź i okolice',
   description:
     'Gładzie, płytki, zabudowy GK, panele i LVT, łazienki od A do Z, elektryka i hydraulika. Wycena online w 2 minuty i panel klienta z postępem prac. Łódź i okolice.',
-  icons: { icon: ICON },
-  openGraph: { images: ['/assets/img/living_marble.webp'] },
+  icons: { icon: '/assets/img/favicon.png', apple: '/assets/img/logo-ukal.png' },
+  openGraph: { images: ['/assets/img/logo-ukal.png'] },
 };
 
 export const viewport: Viewport = {
@@ -37,8 +36,9 @@ const LD = {
 
 export default function SiteLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="pl">
+    <html lang="pl" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=block" rel="stylesheet" />
@@ -50,6 +50,7 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
         <Footer />
         <Fcta />
         <Toast role="status" />
+        <ThemeSwitch />
       </SiteShell>
     </html>
   );

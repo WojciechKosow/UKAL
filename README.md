@@ -24,6 +24,18 @@ npm run typecheck
 | `/panel-klienta` | Panel klienta (demo: tel. 601 555 210)      |
 | `/admin`         | Panel firmy (routing po `#hash`)            |
 
+## Warianty kolorystyczne (demo)
+
+Na dole każdej strony publicznej jest przełącznik **Wariant: Noc · Granat · Grafit · Jasny**.
+Wybór zapisuje się w przeglądarce (`localStorage`, klucz `ukal_theme`) i obowiązuje na wszystkich podstronach.
+Gotowy link dla klienta: dopisz `?theme=granat` (lub `grafit`, `jasny`, `noc`) do adresu, np. `/?theme=jasny`.
+
+- style wariantów: `app/(site)/site.css` (sekcja `THEMES — data-theme on <html>`),
+- lista wariantów: `lib/theme.ts`, przełącznik: `components/site/ThemeSwitch.tsx`.
+
+Po wyborze docelowego wariantu wystarczy usunąć `<ThemeSwitch />` z `app/(site)/layout.tsx`
+(i ewentualnie ustawić wybrany motyw na stałe).
+
 Stare adresy `*.html` przekierowują na nowe (`next.config.ts`).
 
 ## Struktura

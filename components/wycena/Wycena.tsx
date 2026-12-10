@@ -1015,8 +1015,8 @@ export default function Wycena() {
                   <svg className="mark" viewBox="0 0 84 84">
                     <defs>
                       <linearGradient id="okg" x1="0" y1="0" x2="1" y2="1">
-                        <stop stopColor="#a9bcff" />
-                        <stop offset="1" stopColor="#ffe2bd" />
+                        <stop stopColor="#8db8ff" />
+                        <stop offset="1" stopColor="#cfe0ff" />
                       </linearGradient>
                     </defs>
                     <circle className="ring" cx="42" cy="42" r="40" />
