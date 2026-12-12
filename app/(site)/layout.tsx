@@ -5,8 +5,6 @@ import Header from '@/components/site/Header';
 import Footer from '@/components/site/Footer';
 import Fcta from '@/components/site/Fcta';
 import Toast from '@/components/Toast';
-import ThemeSwitch from '@/components/site/ThemeSwitch';
-import { THEME_INIT } from '@/lib/theme';
 import './site.css';
 
 export const metadata: Metadata = {
@@ -36,9 +34,8 @@ const LD = {
 
 export default function SiteLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="pl" suppressHydrationWarning>
+    <html lang="pl">
       <head>
-        <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=block" rel="stylesheet" />
@@ -50,7 +47,6 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
         <Footer />
         <Fcta />
         <Toast role="status" />
-        <ThemeSwitch />
       </SiteShell>
     </html>
   );
